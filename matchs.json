@@ -1,0 +1,101 @@
+{
+ "format": 1,
+ "matches": [
+  {
+   "match_id": "67eb3ed72197",
+   "name": "31102026_CristalsAndCorals_RaptorsSlayers",
+   "date": "2026-10-31",
+   "teams": {
+    "A": "Cristals and Corals",
+    "B": "Raptors Slayers"
+   },
+   "scores": [
+    {
+     "A": 8,
+     "B": 21
+    }
+   ],
+   "fingerprint": "ef72f6e6dafa",
+   "version": "8c48d6ed3d5e",
+   "app": "1.0.0",
+   "published": "2026-12-10T11:04:51",
+   "slug": "31102026_CristalsAndCorals_RaptorsSlayers",
+   "card_v": "e833cf9376"
+  },
+  {
+   "match_id": "49714186d147",
+   "name": "31102026_CristalsAndCorals_RaptorsSlayers_2",
+   "date": "2026-10-31",
+   "teams": {
+    "A": "Cristals and Corals",
+    "B": "Raptors Slayers"
+   },
+   "scores": [
+    {
+     "A": 7,
+     "B": 15
+    },
+    {
+     "A": 10,
+     "B": 14
+    }
+   ],
+   "fingerprint": "7912fd54eabc",
+   "version": "3abf2e5395e8",
+   "app": "1.0.0",
+   "published": "2026-12-10T11:04:51",
+   "slug": "31102026_CristalsAndCorals_RaptorsSlayers_2",
+   "card_v": "424630609c"
+  },
+  {
+   "match_id": "24e6c6b4eed8",
+   "name": "31102026_RaptorsSlayers_RaptorsMargoulins",
+   "date": "2026-10-31",
+   "teams": {
+    "A": "Raptors Slayers",
+    "B": "Raptors Margoulins"
+   },
+   "scores": [
+    {
+     "A": 21,
+     "B": 9
+    }
+   ],
+   "fingerprint": "5e3d3cec102a",
+   "version": "eec93aa01e6e",
+   "app": "1.0.0",
+   "published": "2026-12-10T11:04:51",
+   "slug": "31102026_RaptorsSlayers_RaptorsMargoulins",
+   "card_v": "efa8ee95dd"
+  },
+  {
+   "match_id": "84bbb04a043c",
+   "name": "31102026_RaptorsSlayers_RaptorsMargoulins_2",
+   "date": "2026-10-31",
+   "teams": {
+    "A": "Raptors Slayers",
+    "B": "Raptors Margoulins"
+   },
+   "scores": [
+    {
+     "A": 15,
+     "B": 4
+    },
+    {
+     "A": 12,
+     "B": 14
+    },
+    {
+     "A": 17,
+     "B": 15
+    }
+   ],
+   "fingerprint": "e89ca60f5fc9",
+   "version": "842f91f96872",
+   "app": "1.0.0",
+   "published": "2026-12-10T11:04:51",
+   "slug": "31102026_RaptorsSlayers_RaptorsMargoulins_2",
+   "card_v": "8528ea266a"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": 1,
+ "matches": {
+  "24e6c6b4eed8": {
+   "date": "2026-10-31",
+   "fingerprint": "5e3d3cec102a",
+   "folder": "31102026_RaptorsSlayers_RaptorsMargoulins",
+   "teams": {
+    "A": "Raptors Slayers",
+    "B": "Raptors Margoulins"
+   },
+   "updated": "2026-12-10T11:48:49",
+   "version": "47ea901bbb57"
+  },
+  "49714186d147": {
+   "date": "2026-10-31",
+   "fingerprint": "7912fd54eabc",
+   "folder": "31102026_CristalsAndCorals_RaptorsSlayers_2",
+   "teams": {
+    "A": "Cristals and Corals",
+    "B": "Raptors Slayers"
+   },
+   "updated": "2026-12-10T11:48:49",
+   "version": "4d68afa41c7e"
+  },
+  "67eb3ed72197": {
+   "date": "2026-10-31",
+   "fingerprint": "ef72f6e6dafa",
+   "folder": "31102026_CristalsAndCorals_RaptorsSlayers",
+   "teams": {
+    "A": "Cristals and Corals",
+    "B": "Raptors Slayers"
+   },
+   "updated": "2026-12-10T11:48:49",
+   "version": "66539222f46f"
+  },
+  "84bbb04a043c": {
+   "date": "2026-10-31",
+   "fingerprint": "e89ca60f5fc9",
+   "folder": "31102026_RaptorsSlayers_RaptorsMargoulins_2",
+   "teams": {
+    "A": "Raptors Slayers",
+    "B": "Raptors Margoulins"
+   },
+   "updated": "2026-12-10T11:48:49",
+   "version": "3f23f8b2d150"
+  }
+ },
+ "profiles": {
+  "clubs/C-ada85f47.jpg": "",
+  "clubs/C-ada85f47.json": "2026-11-18T10:21:45",
+  "equipes/E-0b1895ef.json": "2026-11-18T10:27:00",
+  "equipes/E-375c971e.json": "2026-11-18T10:26:17",
+  "equipes/E-75b0fcc3.json": "2026-11-18T10:26:17",
+  "joueurs/J-1862ad0f.json": "2026-11-18T10:22:10",
+  "joueurs/J-4ab47491.json": "2026-11-18T10:22:17",
+  "joueurs/J-541e8c12.json": "2026-11-18T10:22:34",
+  "joueurs/J-6a22a66f.json": "2026-11-18T10:22:22",
+  "joueurs/J-85f7dbea.json": "2026-11-18T10:22:29",
+  "joueurs/J-d56ad4db.json": "2026-11-18T10:22:03"
+ },
+ "removed": {}
+}

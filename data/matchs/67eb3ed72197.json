@@ -1,0 +1,2858 @@
+{
+ "app": "roundnet-scout",
+ "version": 16,
+ "match_id": "67eb3ed72197",
+ "title": "31102026_CristalsAndCorals_RaptorsSlayers",
+ "date": "2026-10-31",
+ "video": "videos/311026_RaptorsSalyers_CristalsCorals_1.mp4",
+ "created": "2026-11-16T13:18:08",
+ "finished": true,
+ "player_ids": {
+  "1": "J-541e8c12",
+  "2": "J-85f7dbea",
+  "3": "J-1862ad0f",
+  "4": "J-d56ad4db"
+ },
+ "players": {
+  "1": "Hugo",
+  "2": "Colin",
+  "3": "Antoine",
+  "4": "Martin"
+ },
+ "teams": {
+  "A": "Cristals and Corals",
+  "B": "Raptors Slayers"
+ },
+ "sets": [
+  {
+   "first_server": 4,
+   "positions": {
+    "W": 3,
+    "N": 2,
+    "E": 1,
+    "S": 4
+   },
+   "start_ms": 0,
+   "points": [
+    {
+     "timestamp_ms": 20108,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 4233
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 6933
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Faible",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 9659
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 2,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 11500
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Simple",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 15185
+      },
+      {
+       "kind": "rally",
+       "index": 5,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 17833
+      },
+      {
+       "kind": "rally",
+       "index": 6,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": null,
+       "attack": {
+        "player": 3,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit",
+        "cause": "Directe"
+       },
+       "t_ms": 20108
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 1,
+     "server": 4,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 0,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 2,
+      "E": 1,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 0
+    },
+    {
+     "timestamp_ms": 28281,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 21700
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 24380
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Directe"
+       },
+       "t_ms": 28281
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 2,
+     "server": 1,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 0,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 2,
+      "E": 1,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 1
+    },
+    {
+     "timestamp_ms": 43333,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Drop",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 29442
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Bas"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 31500
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 34333
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Angle"
+       },
+       "t_ms": 36800
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 40433
+      },
+      {
+       "kind": "rally",
+       "index": 5,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Point",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 43333
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 3,
+     "server": 1,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 0,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 1,
+      "E": 2,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 2
+    },
+    {
+     "timestamp_ms": 51933,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 46393
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Faible",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 49366
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 51933
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Faute",
+        "touch": "Basse",
+        "height": "Tête",
+        "cause": "Provoquée",
+        "tech": "Contre"
+       },
+       "pass": null,
+       "attack": null,
+       "t_ms": 49666
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 4,
+     "server": 3,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 1,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 4,
+      "S": 3
+     },
+     "score_A": 1,
+     "score_B": 3
+    },
+    {
+     "timestamp_ms": 59233,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Drop",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 53730
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 56703
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Point",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 59233
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 5,
+     "server": 3,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 1,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 4
+    },
+    {
+     "timestamp_ms": 63500,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 2,
+       "t_ms": 61833
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Point",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 63500
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 6,
+     "server": 2,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 1,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 5
+    },
+    {
+     "timestamp_ms": 70033,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Drop",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 2,
+       "t_ms": 65533
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Bas"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 67500
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête",
+        "tech": "Contre"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 70033
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 7,
+     "server": 2,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 1,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 2,
+      "N": 1,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 1,
+     "score_B": 6
+    },
+    {
+     "timestamp_ms": 93762,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 72399
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Simple",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 74966
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Angle"
+       },
+       "t_ms": 77043
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 80400
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 83359
+      },
+      {
+       "kind": "rally",
+       "index": 5,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 2,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 85170
+      },
+      {
+       "kind": "rally",
+       "index": 6,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 86935
+      },
+      {
+       "kind": "rally",
+       "index": 7,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 91161
+      },
+      {
+       "kind": "rally",
+       "index": 8,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Bas"
+       },
+       "pass": null,
+       "attack": {
+        "player": 3,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 92601
+      },
+      {
+       "kind": "rally",
+       "index": 9,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 2,
+        "value": "Faute",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit",
+        "cause": "Directe"
+       },
+       "t_ms": 93762
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 8,
+     "server": 4,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 2,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 3,
+      "E": 4,
+      "S": 2
+     },
+     "score_A": 1,
+     "score_B": 7
+    },
+    {
+     "timestamp_ms": 99567,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 95866
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Directe"
+       },
+       "t_ms": 99567
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 9,
+     "server": 4,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 2,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 4,
+      "E": 3,
+      "S": 2
+     },
+     "score_A": 1,
+     "score_B": 8
+    },
+    {
+     "timestamp_ms": 104133,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Drop",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 101333
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Faute",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit",
+        "cause": "Directe"
+       },
+       "t_ms": 104133
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 10,
+     "server": 1,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 2,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 4,
+      "E": 3,
+      "S": 2
+     },
+     "score_A": 2,
+     "score_B": 8
+    },
+    {
+     "timestamp_ms": 115403,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 109333
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 112000
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 115403
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 11,
+     "server": 1,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 2,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 2,
+      "N": 4,
+      "E": 3,
+      "S": 1
+     },
+     "score_A": 2,
+     "score_B": 9
+    },
+    {
+     "timestamp_ms": 123266,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 117771
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 119907
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Point",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Retro"
+       },
+       "t_ms": 121966
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 12,
+     "server": 3,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 3,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 4,
+      "N": 3,
+      "E": 1,
+      "S": 2
+     },
+     "score_A": 2,
+     "score_B": 10
+    },
+    {
+     "timestamp_ms": 126900,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Haut",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 124319
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Point",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 126900
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 13,
+     "server": 3,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 3,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 4,
+      "E": 1,
+      "S": 2
+     },
+     "score_A": 3,
+     "score_B": 10
+    },
+    {
+     "timestamp_ms": 129633,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Faute",
+       "serve2": "Faute",
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Bas",
+       "player": 2,
+       "t_ms": 129633
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 14,
+     "server": 2,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 3,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 4,
+      "E": 1,
+      "S": 2
+     },
+     "score_A": 3,
+     "score_B": 11
+    },
+    {
+     "timestamp_ms": 133466,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Point",
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 2,
+       "t_ms": 133466
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 15,
+     "server": 2,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 3,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 4,
+      "E": 2,
+      "S": 1
+     },
+     "score_A": 4,
+     "score_B": 11
+    },
+    {
+     "timestamp_ms": 139644,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 137900
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Angle",
+        "cause": "Directe"
+       },
+       "t_ms": 139644
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 16,
+     "server": 4,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 4,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 4,
+      "N": 2,
+      "E": 1,
+      "S": 3
+     },
+     "score_A": 4,
+     "score_B": 12
+    },
+    {
+     "timestamp_ms": 152200,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 140966
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Faible",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 144266
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 3,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 146053
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 149166
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Point",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 152200
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 17,
+     "server": 4,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 4,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 2,
+      "E": 1,
+      "S": 4
+     },
+     "score_A": 4,
+     "score_B": 13
+    },
+    {
+     "timestamp_ms": 155573,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Faute",
+       "serve2": "Faute",
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Fort",
+       "serve2_spin": "Sans",
+       "serve2_position": "Gauche",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 155573
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 18,
+     "server": 1,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 4,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 2,
+      "E": 1,
+      "S": 4
+     },
+     "score_A": 4,
+     "score_B": 14
+    },
+    {
+     "timestamp_ms": 166400,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 157900
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 160171
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 162679
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 166400
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Faute",
+        "touch": "Basse",
+        "height": "Tête",
+        "cause": "Provoquée",
+        "tech": "Contre"
+       },
+       "pass": null,
+       "attack": null,
+       "t_ms": 166400
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 19,
+     "server": 1,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 4,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 1,
+      "E": 2,
+      "S": 4
+     },
+     "score_A": 4,
+     "score_B": 15
+    },
+    {
+     "timestamp_ms": 171466,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Haut",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 168633
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 171466
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 20,
+     "server": 3,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 5,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 4,
+      "S": 3
+     },
+     "score_A": 4,
+     "score_B": 16
+    },
+    {
+     "timestamp_ms": 181998,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 173500
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Angle"
+       },
+       "t_ms": 176285
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Bas"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 179304
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 181998
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 21,
+     "server": 3,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 5,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 4,
+     "score_B": 17
+    },
+    {
+     "timestamp_ms": 189800,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 2,
+       "t_ms": 183066
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 186827
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Faute",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 189800
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 22,
+     "server": 2,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 5,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 2,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 4,
+     "score_B": 18
+    },
+    {
+     "timestamp_ms": 191703,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Point",
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 2,
+       "t_ms": 191703
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 23,
+     "server": 2,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 5,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 2,
+      "N": 1,
+      "E": 3,
+      "S": 4
+     },
+     "score_A": 5,
+     "score_B": 18
+    },
+    {
+     "timestamp_ms": 196905,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": "Point",
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Bas",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 196905
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 24,
+     "server": 4,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 6,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 3,
+      "E": 4,
+      "S": 2
+     },
+     "score_A": 5,
+     "score_B": 19
+    },
+    {
+     "timestamp_ms": 221066,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 4,
+       "t_ms": 199877
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 202400
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Simple",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 205217
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Haute",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 207539
+      },
+      {
+       "kind": "rally",
+       "index": 4,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 210233
+      },
+      {
+       "kind": "rally",
+       "index": 5,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": null,
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Faible",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 211812
+      },
+      {
+       "kind": "rally",
+       "index": 6,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Avantage",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Angle"
+       },
+       "t_ms": 215166
+      },
+      {
+       "kind": "rally",
+       "index": 7,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Mauvaise",
+        "touch": "Haute",
+        "distance": "Loin",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 217666
+      },
+      {
+       "kind": "rally",
+       "index": 8,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 3,
+        "value": "Mauvaise",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Bas"
+       },
+       "attack": {
+        "player": 4,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit",
+        "cause": "Provoquée"
+       },
+       "t_ms": 221066
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 25,
+     "server": 4,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 6,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 4,
+      "E": 3,
+      "S": 2
+     },
+     "score_A": 6,
+     "score_B": 19
+    },
+    {
+     "timestamp_ms": 225140,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Point",
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 225140
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 26,
+     "server": 1,
+     "server_side": "G",
+     "serving_team": "A",
+     "rotation": 6,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 1,
+      "N": 4,
+      "E": 3,
+      "S": 2
+     },
+     "score_A": 7,
+     "score_B": 19
+    },
+    {
+     "timestamp_ms": 227601,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "A",
+       "serve1": "Faute",
+       "serve2": "Faute",
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Gauche",
+       "serve_height": "Corps",
+       "serve2_power": "Fort",
+       "serve2_spin": "Sans",
+       "serve2_position": "Gauche",
+       "serve2_height": "Corps",
+       "player": 1,
+       "t_ms": 227601
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 27,
+     "server": 1,
+     "server_side": "D",
+     "serving_team": "A",
+     "rotation": 6,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 2,
+      "N": 4,
+      "E": 3,
+      "S": 1
+     },
+     "score_A": 7,
+     "score_B": 20
+    },
+    {
+     "timestamp_ms": 239211,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Moyen",
+       "serve_spin": "Sans",
+       "serve_position": "Corps",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 231100
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Haute",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Simple",
+        "power": "Faible",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 233917
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "height": "Tête"
+       },
+       "pass": null,
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Droit"
+       },
+       "t_ms": 236007
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 2,
+        "value": "Sauvée",
+        "touch": "Haute",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Haute",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 2,
+        "value": "Point",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Vertical",
+        "direction": "Angle"
+       },
+       "t_ms": 239211
+      }
+     ],
+     "winner": "A",
+     "set": 1,
+     "number": 28,
+     "server": 3,
+     "server_side": "G",
+     "serving_team": "B",
+     "rotation": 7,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 4,
+      "N": 3,
+      "E": 1,
+      "S": 2
+     },
+     "score_A": 8,
+     "score_B": 20
+    },
+    {
+     "timestamp_ms": 251800,
+     "blocks": [
+      {
+       "kind": "serve",
+       "index": 0,
+       "team": "B",
+       "serve1": null,
+       "serve2": null,
+       "serve_power": "Fort",
+       "serve_spin": "Sans",
+       "serve_position": "Droite",
+       "serve_height": "Corps",
+       "serve2_power": "Moyen",
+       "serve2_spin": "Sans",
+       "serve2_position": "Droite",
+       "serve2_height": "Corps",
+       "player": 3,
+       "t_ms": 241905
+      },
+      {
+       "kind": "rally",
+       "index": 1,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Bonne",
+        "touch": "Haute",
+        "height": "Tête"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Horizontal",
+        "direction": "Droit"
+       },
+       "t_ms": 245166
+      },
+      {
+       "kind": "rally",
+       "index": 2,
+       "team": "B",
+       "defense": {
+        "player": 3,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Bas"
+       },
+       "pass": {
+        "player": 4,
+        "value": "Bonne",
+        "touch": "Basse",
+        "distance": "Proche",
+        "height": "Tête"
+       },
+       "attack": {
+        "player": 3,
+        "value": "Avantage",
+        "power": "Fort",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Droit"
+       },
+       "t_ms": 247710
+      },
+      {
+       "kind": "rally",
+       "index": 3,
+       "team": "A",
+       "defense": {
+        "player": 1,
+        "value": "Sauvée",
+        "touch": "Basse",
+        "height": "Haut"
+       },
+       "pass": {
+        "player": 2,
+        "value": "Parfaite",
+        "touch": "Basse",
+        "distance": "Anneau",
+        "height": "Haut"
+       },
+       "attack": {
+        "player": 1,
+        "value": "Faute",
+        "power": "Moyen",
+        "spin": "Sans",
+        "angle": "Moyen",
+        "direction": "Retro",
+        "cause": "Directe"
+       },
+       "t_ms": 251800
+      }
+     ],
+     "winner": "B",
+     "set": 1,
+     "number": 29,
+     "server": 3,
+     "server_side": "D",
+     "serving_team": "B",
+     "rotation": 7,
+     "rotation_fix": 0,
+     "positions": {
+      "W": 3,
+      "N": 4,
+      "E": 1,
+      "S": 2
+     },
+     "score_A": 8,
+     "score_B": 21
+    }
+   ],
+   "replays": [],
+   "closed": true
+  }
+ ]
+}

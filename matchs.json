@@ -2,6 +2,31 @@
  "format": 1,
  "matches": [
   {
+   "match_id": "73139511bdba",
+   "name": "19122026_Draken_Colin&Laura",
+   "date": "2026-12-19",
+   "teams": {
+    "A": "Draken",
+    "B": "Colin & Laura"
+   },
+   "scores": [
+    {
+     "A": 17,
+     "B": 8
+    },
+    {
+     "A": 17,
+     "B": 4
+    }
+   ],
+   "fingerprint": "336963e3e212",
+   "version": "5191b73b10f0",
+   "app": "1.0.0",
+   "published": "2026-12-27T12:09:06",
+   "slug": "19122026_Draken_Colin-Laura",
+   "card_v": "a72eee5f2f"
+  },
+  {
    "match_id": "67eb3ed72197",
    "name": "31102026_CristalsAndCorals_RaptorsSlayers",
    "date": "2026-10-31",

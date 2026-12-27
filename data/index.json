@@ -34,6 +34,17 @@
    "updated": "2026-12-10T11:48:49",
    "version": "66539222f46f"
   },
+  "73139511bdba": {
+   "date": "2026-12-19",
+   "fingerprint": "336963e3e212",
+   "folder": "19122026_Draken_Colin&Laura",
+   "teams": {
+    "A": "Draken",
+    "B": "Colin & Laura"
+   },
+   "updated": "2026-12-27T12:09:11",
+   "version": "30d1022b4740"
+  },
   "84bbb04a043c": {
    "date": "2026-10-31",
    "fingerprint": "e89ca60f5fc9",
@@ -58,6 +69,8 @@
   "equipes/E-0b1895ef.json": "2026-11-18T10:27:00",
   "equipes/E-375c971e.json": "2026-11-18T10:26:17",
   "equipes/E-75b0fcc3.json": "2026-11-18T10:26:17",
+  "equipes/E-c3ddc5ea.json": "2026-12-25T10:13:16",
+  "equipes/E-dba9340c.json": "2026-12-24T20:37:17",
   "joueurs/J-07bb58ae.json": "2026-12-24T20:25:40",
   "joueurs/J-1862ad0f.json": "2026-11-18T10:22:10",
   "joueurs/J-2ba69ad7.json": "2026-12-24T20:25:10",
@@ -68,7 +81,12 @@
   "joueurs/J-6a22a66f.json": "2026-11-18T10:22:22",
   "joueurs/J-84ec7e50.json": "2026-12-24T20:25:31",
   "joueurs/J-85f7dbea.json": "2026-11-18T10:22:29",
+  "joueurs/J-9627bce8.json": "2026-12-24T20:34:52",
+  "joueurs/J-ae5d8e4d.json": "2026-12-24T20:34:44",
+  "joueurs/J-b0eed4a9.json": "2026-12-24T20:36:31",
   "joueurs/J-babb2a47.json": "2026-12-24T20:25:20",
+  "joueurs/J-c7da4fcb.json": "2026-12-24T20:36:22",
+  "joueurs/J-d05b71b8.json": "2026-12-24T20:36:14",
   "joueurs/J-d56ad4db.json": "2026-11-18T10:22:03"
  },
  "removed": {}
